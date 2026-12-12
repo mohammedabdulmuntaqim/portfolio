@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <title>Mohammed Abdul Muntaqim – MERN Stack Developer</title>
+    <meta
+      name="description"
+      content="Portfolio of Mohammed Abdul Muntaqim, a MERN Stack Developer from Hyderabad building responsive, full-stack web applications with React, Node.js, Express and MongoDB."
+    />
+    <meta name="author" content="Mohammed Abdul Muntaqim" />
+    <meta name="theme-color" content="#101C2C" />
+
+    <!-- Open Graph (add og:url and og:image once your domain is live) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Mohammed Abdul Muntaqim – MERN Stack Developer" />
+    <meta
+      property="og:description"
+      content="Full-stack MERN developer building practical, user-focused web applications."
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply the saved theme before React loads, so the page never flashes the wrong colours.
+         First-time visitors get dark mode. -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('theme') || 'dark';
+          if (theme === 'dark') document.documentElement.classList.add('dark');
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
