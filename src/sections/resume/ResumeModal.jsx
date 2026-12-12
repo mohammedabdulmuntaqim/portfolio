@@ -1,4 +1,4 @@
-import { ExternalLink, FileText, Mail } from 'lucide-react'
+import { Download, ExternalLink, FileText, Mail } from 'lucide-react'
 import { profile } from '../../data/profile'
 import Button from '../../components/ui/Button'
 import Modal from '../../components/ui/Modal'
@@ -13,9 +13,14 @@ export default function ResumeModal({ open, onClose }) {
         Close
       </Button>
       {resume && (
-        <Button href={resume} target="_blank" rel="noreferrer" variant="outline" className="px-4 py-2.5">
-          <ExternalLink size={16} /> Open in new tab
-        </Button>
+        <>
+          <Button href={resume} target="_blank" rel="noreferrer" variant="outline" className="px-4 py-2.5">
+            <ExternalLink size={16} /> Open in new tab
+          </Button>
+          <Button href={resume} download={profile.resumeFileName} className="px-4 py-2.5">
+            <Download size={16} /> Download
+          </Button>
+        </>
       )}
     </div>
   )

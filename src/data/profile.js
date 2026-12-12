@@ -30,10 +30,9 @@ export const profile = {
   // Files live in the /public folder.
   photo: '/images/profile.webp',
   avatar: '/images/profile-avatar.webp',
-  // Add your PDF to public/resume/ and set the path, e.g. '/resume/Mohammed-Abdul-Muntaqim-Resume.pdf'
-  // While this is null, "View Resume" shows a short "coming soon" message.
-  resume: null,
+  // The PDF lives in public/resume/. To replace it, overwrite the file and keep the same name.
+  resume: '/resume/Mohammed-Abdul-Muntaqim-Resume.pdf',
 
-  // Add your Vercel URL here once deployed.
-  siteUrl: '',
+  // Your live site address.
+  siteUrl: 'https://muntaqim-portfolio-gilt.vercel.app',
 }

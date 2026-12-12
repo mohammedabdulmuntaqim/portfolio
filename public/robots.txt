@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muntaqim-portfolio-gilt.vercel.app/sitemap.xml

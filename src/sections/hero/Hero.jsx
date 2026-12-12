@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { motion } from 'motion/react'
-import { ArrowDown, BriefcaseBusiness, FileText } from 'lucide-react'
+import { BriefcaseBusiness, Download, FileText } from 'lucide-react'
 import { profile } from '../../data/profile'
 import { useTypewriter } from '../../hooks/useTypewriter'
 import Button from '../../components/ui/Button'
@@ -70,16 +70,28 @@ export default function Hero() {
               {profile.intro}
             </motion.p>
 
-            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-3">
-              <Button href="#projects">
-                View My Work <ArrowDown size={16} />
+            <motion.div variants={fadeUp} className="mt-8 flex flex-wrap gap-2.5">
+              <Button href="#projects" className="px-5">
+                View My Work
               </Button>
-              <Button href="#contact" variant="outline">
+              <Button href="#contact" variant="outline" className="px-5">
                 <BriefcaseBusiness size={16} /> Hire Me
               </Button>
-              <Button variant="ghost" onClick={() => setResumeOpen(true)} aria-haspopup="dialog">
+              <Button variant="outline" className="px-5" onClick={() => setResumeOpen(true)} aria-haspopup="dialog">
                 <FileText size={16} /> View Resume
               </Button>
+              {profile.resume && (
+                <Button
+                  href={profile.resume}
+                  download={profile.resumeFileName}
+                  variant="outline"
+                  aria-label="Download resume (PDF)"
+                  title="Download resume (PDF)"
+                  className="px-3"
+                >
+                  <Download size={16} />
+                </Button>
+              )}
             </motion.div>
 
             <motion.div variants={fadeUp} className="mt-8">
