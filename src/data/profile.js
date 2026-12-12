@@ -32,6 +32,7 @@ export const profile = {
   avatar: '/images/profile-avatar.webp',
   // The PDF lives in public/resume/. To replace it, overwrite the file and keep the same name.
   resume: '/resume/Mohammed-Abdul-Muntaqim-Resume.pdf',
+  resumeFileName: 'Mohammed-Abdul-Muntaqim-Resume.pdf',
 
   // Your live site address.
   siteUrl: 'https://muntaqim-portfolio-gilt.vercel.app',
