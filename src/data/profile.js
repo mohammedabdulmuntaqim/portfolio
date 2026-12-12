@@ -35,5 +35,5 @@ export const profile = {
   resumeFileName: 'Mohammed-Abdul-Muntaqim-Resume.pdf',
 
   // Your live site address.
-  siteUrl: 'https://muntaqim-portfolio-gilt.vercel.app',
+  siteUrl: 'https://muntaqim-portfolio-one.vercel.app',
 }
